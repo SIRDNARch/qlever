@@ -38,7 +38,7 @@ our [2023 book chapter](https://ad-publications.cs.uni-freiburg.de/CHAPTER_knowl
 our [TGDK'24 article](https://drops.dagstuhl.de/entities/document/10.4230/TGDK.2.2.3) (the dblp knowledge graph and SPARQL endpoint),
 our [SIGSPATIAL'25
 paper](https://ad-publications.cs.uni-freiburg.de/SIGSPATIAL_spatialjoin_BBK_2025.pdf)
-(efficient spatial joins, with a performance evaluation against PostgreSQL+PostGIS),
+(efficient spatial joins, with a performance evaluation against PostgreSQL+PostGIS),asdadasdASD
 our [ISWC'25 GRASP paper](https://ad-publications.cs.uni-freiburg.de/ISWC_grasp_WB_2025.pdf) (zero-shot question answering on RDF graphs),
 and our [ISWC'25 Sparqloscope paper](https://ad-publications.cs.uni-freiburg.de/ISWC_sparqloscope_BKTU_2025.pdf)
 (a comprehensive SPARQL benchmark with a performance comparison of QLever and
