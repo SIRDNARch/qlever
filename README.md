@@ -30,7 +30,7 @@ trillion triples and runs on a single PC. The demos also feature QLever's
 context-sensitive autocompletion, which makes SPARQL query construction so much
 easier. The datasets are updated regularly. Click on "Index Information" for a
 short description (with dates) and basic statistics.
-
+34243232sfsdfdsfsdafasd
 If you use QLever in your research work, please cite one of the following publications:
 our [CIKM'17 paper](https://ad-publications.informatik.uni-freiburg.de/CIKM_qlever_BB_2017.pdf) (QLever's beginning, combination of SPARQL and text search),
 our [CIKM'22 paper](https://ad-publications.cs.uni-freiburg.de/CIKM_sparql_autocompletion_BKKKS_2022.pdf) (QLever's autocompletion, with an extensive evaluation),
@@ -38,7 +38,7 @@ our [2023 book chapter](https://ad-publications.cs.uni-freiburg.de/CHAPTER_knowl
 our [TGDK'24 article](https://drops.dagstuhl.de/entities/document/10.4230/TGDK.2.2.3) (the dblp knowledge graph and SPARQL endpoint),
 our [SIGSPATIAL'25
 paper](https://ad-publications.cs.uni-freiburg.de/SIGSPATIAL_spatialjoin_BBK_2025.pdf)
-(efficient spatial joins, with a performance evaluation against PostgreSQL+PostGIS),
+(efficient spatial joins, with a performance evaluation against PostgreSQL+PostGIS),asdadasdASD
 our [ISWC'25 GRASP paper](https://ad-publications.cs.uni-freiburg.de/ISWC_grasp_WB_2025.pdf) (zero-shot question answering on RDF graphs),
 and our [ISWC'25 Sparqloscope paper](https://ad-publications.cs.uni-freiburg.de/ISWC_sparqloscope_BKTU_2025.pdf)
 (a comprehensive SPARQL benchmark with a performance comparison of QLever and
